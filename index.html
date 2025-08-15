@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đề chọn ĐTQG tỉnh An Giang năm 2025 vòng 1</title>
+    <!-- Thư viện Tailwind CSS để tạo kiểu dáng hiện đại và đáp ứng -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f3f4f6;
+        }
+        .problem-card {
+            background-color: #ffffff;
+            border-radius: 12px;
+            padding: 2.5rem;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            margin-bottom: 2rem;
+        }
+        .problem-title {
+            color: #1f2937;
+            font-size: 2.25rem;
+            font-weight: 700;
+            line-height: 1.2;
+        }
+        .problem-subtitle {
+            color: #4b5563;
+            font-size: 1.125rem;
+            font-weight: 600;
+            margin-top: 0.5rem;
+        }
+        .section-heading {
+            color: #1f2937;
+            font-size: 1.5rem;
+            font-weight: 600;
+            margin-top: 1.5rem;
+            margin-bottom: 0.75rem;
+        }
+        .list-item {
+            color: #4b5563;
+            margin-bottom: 0.25rem;
+            list-style-type: disc;
+            margin-left: 1.25rem;
+        }
+    </style>
+    <!-- Thêm thư viện MathJax để render LaTeX -->
+    <script type="text/javascript" async
+        src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.7/MathJax.js?config=TeX-MML-AM_CHTML">
+    </script>
+    <script type="text/x-mathjax-config">
+        MathJax.Hub.Config({
+            tex2jax: {inlineMath: [['$','$'], ['\\(','\\)']]},
+            "HTML-CSS": {preferredFont: "Latin Modern Math", availableFonts: ["Latin Modern Math"]},
+            showProcessingMessages: false,
+            messageStyle: "none"
+        });
+    </script>
+</head>
+<body class="p-8">
+
+    <!-- Container chính của trang web -->
+    <div class="max-w-4xl mx-auto p-4 md:p-8">
+        <h1 class="text-4xl md:text-5xl font-extrabold text-center text-gray-800 mb-12">
+            Đề chọn ĐTQG tỉnh An Giang năm 2025 vòng 1
+        </h1>
+
+        <!-- Bài 1: Truy vấn tích lớn nhất -->
+        <div class="problem-card">
+            <h2 class="problem-title">Bài 1: Truy vấn tích lớn nhất</h2>
+            <p class="problem-subtitle">Điểm: 7₫</p>
+            <hr class="my-6 border-gray-200">
+
+            <div class="problem-content">
+                <h3 class="section-heading">Mô tả bài toán:</h3>
+                <p class="text-gray-600 leading-relaxed">
+                    Cho số nguyên dương n, cho mảng $a_1, a_2, ..., a_n$.
+                    Cho $q$ truy vấn, mỗi truy vấn chứa 2 số $L, R$.
+                    Với mỗi truy vấn, chọn 3 chỉ số $i, j, k$ sao cho $L \le i < j < k \le R$ để tích $a[i] \cdot a[j] \cdot a[k]$ là lớn nhất.
+                </p>
+
+                <h3 class="section-heading">Ràng buộc:</h3>
+                <ul class="list-none p-0">
+                    <li class="list-item"><b>$3 \le n \le 3 \cdot 10^5$</b></li>
+                    <li class="list-item"><b>$1 \le q \le 10^5$</b></li>
+                    <li class="list-item"><b>$2 \le L+1 < R \le 3 \cdot 10^5$</b></li>
+                </ul>
+                
+                <h3 class="section-heading">Subtask:</h3>
+                <ul class="list-none p-0">
+                    <li class="list-item"><b>Subtask 1 (30%):</b> $n \le 100, q = 1$</li>
+                    <li class="list-item"><b>Subtask 2 (40%):</b> $n \le 10^5, q \le 100$</li>
+                    <li class="list-item"><b>Subtask 3 (30%):</b> Không giới hạn gì thêm</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Bài 2: Tối ưu hóa sản xuất -->
+        <div class="problem-card">
+            <h2 class="problem-title">Bài 2: Tối ưu hóa sản xuất</h2>
+            <p class="problem-subtitle">Điểm: 7₫</p>
+            <hr class="my-6 border-gray-200">
+
+            <div class="problem-content">
+                <h3 class="section-heading">Mô tả bài toán:</h3>
+                <p class="text-gray-600 leading-relaxed">
+                    Cho $A$ nguyên liệu loại Q và $B$ nguyên liệu loại P. Để tạo một sản phẩm thứ $i$ cần $a[i]$ nguyên liệu loại Q và $b[i]$ nguyên liệu loại P. Nhà máy muốn tận dụng hết $A, B$ nguyên liệu. Có $m$ sản phẩm có thể tạo. Đếm số phương án để dùng hết $A, B$ nguyên liệu.
+                    Biết 2 phương án $x[1...k] \ne y[1...k]$ khác nhau khi số lượng sản phẩm khác nhau.
+                </p>
+
+                <h3 class="section-heading">Ràng buộc:</h3>
+                <ul class="list-none p-0">
+                    <li class="list-item"><b>$m \le 10$</b></li>
+                    <li class="list-item"><b>$a[i], b[i] \le 5$</b></li>
+                    <li class="list-item"><b>$A, B \le 10^9$</b></li>
+                </ul>
+
+                <h3 class="section-heading">Subtask:</h3>
+                <ul class="list-none p-0">
+                    <li class="list-item"><b>Subtask 1 (60%):</b> $A, B \le 1000$</li>
+                    <li class="list-item"><b>Subtask 2 (40%):</b> Không giới hạn gì thêm</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Bài 3: Đếm cặp thỏa mãn điều kiện -->
+        <div class="problem-card">
+            <h2 class="problem-title">Bài 3: Đếm cặp thỏa mãn điều kiện</h2>
+            <p class="problem-subtitle">Điểm: 6₫</p>
+            <hr class="my-6 border-gray-200">
+            
+            <div class="problem-content">
+                <h3 class="section-heading">Mô tả bài toán:</h3>
+                <p class="text-gray-600 leading-relaxed">
+                    Cho số nguyên dương $n, k$, mảng $a_1, a_2, ..., a_n$.
+                    Đếm số cặp $i, j$ thoả mãn $a[i] + \min(a[i], a[i+1], ..., a[j]) - a[j] \le k$, với $1 \le i \le j \le n$.
+                </p>
+
+                <h3 class="section-heading">Ràng buộc:</h3>
+                <ul class="list-none p-0">
+                    <li class="list-item"><b>$1 \le n \le 10^5$</b></li>
+                    <li class="list-item"><b>$1 \le k \le 10^{12}$</b></li>
+                    <li class="list-item"><b>$|a[i]| \le 10^{12}$</b></li>
+                </ul>
+
+                <h3 class="section-heading">Subtask:</h3>
+                <ul class="list-none p-0">
+                    <li class="list-item"><b>Subtask 1 (30%):</b> $n \le 5000$</li>
+                    <li class="list-item"><b>Subtask 2 (30%):</b> Các giá trị $a[i]$ phân biệt</li>
+                    <li class="list-item"><b>Subtask 3 (30%):</b> $|a[i]| \le 10^6$</li>
+                    <li class="list-item"><b>Subtask 4 (10%):</b> Không giới hạn gì thêm</li>
+                </ul>
+
+                <h3 class="section-heading">Ví dụ:</h3>
+                <pre class="bg-gray-100 text-gray-700 p-4 rounded-md overflow-x-auto">
+<b>Input:</b>
+5 10
+15 10 3 4 8
+
+<b>Output:</b>
+11
+                </pre>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
