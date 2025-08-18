@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Đề chọn ĐTQG tỉnh An Giang năm 2025 vòng 1</title>
+    <title>Các bài toán lập trình</title>
     <!-- Thư viện Tailwind CSS để tạo kiểu dáng hiện đại và đáp ứng -->
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -65,7 +65,7 @@
     <!-- Container chính của trang web -->
     <div class="max-w-4xl mx-auto p-4 md:p-8">
         <h1 class="text-4xl md:text-5xl font-extrabold text-center text-gray-800 mb-12">
-            Đề chọn ĐTQG tỉnh An Giang năm 2025 vòng 1
+            Đề chọn ĐTQG tỉnh An Giang năm 2025
         </h1>
 
         <!-- Bài 1: Truy vấn tích lớn nhất -->
@@ -162,6 +162,100 @@
 
 <b>Output:</b>
 11
+                </pre>
+            </div>
+        </div>
+
+        <!-- Bài 4: Bao hàm nhau -->
+        <div class="problem-card">
+            <h2 class="problem-title">Bài 4: Bao hàm nhau</h2>
+            <p class="problem-subtitle">Điểm: 7₫</p>
+            <hr class="my-6 border-gray-200">
+
+            <div class="problem-content">
+                <h3 class="section-heading">Mô tả bài toán:</h3>
+                <p class="text-gray-600 leading-relaxed">
+                    Cho một máy có các tính chất được thể hiện bằng xâu. '+' khi máy có tính chất thứ $k$ và '-' khi không có tính chất thứ $k$. Máy $u$ bao hàm máy $v$ khi $u$ có tất cả các tính chất mà $v$ có, đồng thời có ít nhất 1 tính chất mà $v$ không có.
+                    Cho $m$ máy và $n$ tính chất, đếm xem có bao nhiêu cặp máy bao hàm nhau.
+                </p>
+
+                <h3 class="section-heading">Ví dụ:</h3>
+                <ul class="list-none p-0">
+                    <li class="list-item">Máy $u$ và $v$ có tính chất lần lượt là "$+-++-+$" và "$--++-+$" thì $u$ bao hàm $v$.</li>
+                    <li class="list-item">Máy $u$ và $v$ có tính chất lần lượt là "$+-++-+$" và "$+-++-+$" thì $u$ không bao hàm $v$ và ngược lại.</li>
+                </ul>
+
+                <h3 class="section-heading">Ràng buộc:</h3>
+                <ul class="list-none p-0">
+                    <li class="list-item"><b>$1 \le m \le 2 \cdot 10^5$</b></li>
+                    <li class="list-item"><b>$1 \le n \le 20$</b></li>
+                </ul>
+                
+                <h3 class="section-heading">Subtask:</h3>
+                <ul class="list-none p-0">
+                    <li class="list-item"><b>Subtask 1 (25%):</b> $m \le 200, n \le 10$</li>
+                    <li class="list-item"><b>Subtask 2 (25%):</b> $m \le 2 \cdot 10^5, n = 3$</li>
+                    <li class="list-item"><b>Subtask 3 (50%):</b> Không giới hạn gì thêm</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Bài 5: Đại địa chủ -->
+        <div class="problem-card">
+            <h2 class="problem-title">Bài 5: Đại địa chủ</h2>
+            <p class="problem-subtitle">Điểm: 7₫</p>
+            <hr class="my-6 border-gray-200">
+
+            <div class="problem-content">
+                <h3 class="section-heading">Mô tả bài toán:</h3>
+                <p class="text-gray-600 leading-relaxed">
+                    Đại địa chủ muốn mua $k$ mảnh đất hình vuông không giao nhau. Cho mảnh đất lớn $m \times n$ được chia làm những mảnh đất hình vuông 1 đơn vị với $a[i][j]$ là giá tiền khi mua mảnh đất thứ $i, j$. Địa chủ có $t$ số tiền và muốn mua sao cho diện tích đất là lớn nhất.
+                </p>
+
+                <h3 class="section-heading">Ràng buộc:</h3>
+                <ul class="list-none p-0">
+                    <li class="list-item"><b>$n, m \le 1000$</b></li>
+                    <li class="list-item"><b>$k \le 2$</b></li>
+                </ul>
+                
+                <h3 class="section-heading">Subtask:</h3>
+                <ul class="list-none p-0">
+                    <li class="list-item"><b>Subtask 1 (25%):</b> $n, m \le 10, k = 1$</li>
+                    <li class="list-item"><b>Subtask 2 (25%):</b> $n, m \le 1000, k = 1$</li>
+                    <li class="list-item"><b>Subtask 3 (25%):</b> $n, m \le 10, k = 2$</li>
+                    <li class="list-item"><b>Subtask 4 (25%):</b> $n, m \le 300, k = 2$</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Bài 6: Tính tổng max -->
+        <div class="problem-card">
+            <h2 class="problem-title">Bài 6: Tính tổng max</h2>
+            <p class="problem-subtitle">Điểm: 6₫</p>
+            <hr class="my-6 border-gray-200">
+
+            <div class="problem-content">
+                <h3 class="section-heading">Mô tả bài toán:</h3>
+                <p class="text-gray-600 leading-relaxed">
+                    Cho $n$ số nguyên dương $L, R$. Tính:
+                    $$ \sum_{x_1=L_1}^{R_1} \sum_{x_2=L_2}^{R_2} ... \sum_{x_n=L_n}^{R_n} \max(x_1, x_2, ..., x_n) $$
+                </p>
+
+                <h3 class="section-heading">Ràng buộc:</h3>
+                <ul class="list-none p-0">
+                    <li class="list-item"><b>$n \le 1111$</b></li>
+                    <li class="list-item"><b>$L, R \le 10^9$</b></li>
+                </ul>
+
+                <h3 class="section-heading">Ví dụ:</h3>
+                <pre class="bg-gray-100 text-gray-700 p-4 rounded-md overflow-x-auto">
+<b>Input:</b>
+2
+1 2
+2 3
+
+<b>Output:</b>
+10
                 </pre>
             </div>
         </div>
